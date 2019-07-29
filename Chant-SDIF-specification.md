@@ -103,7 +103,7 @@ Chant library can interpret of StreamID whose Source field is 'Chant' and where 
 
 There exist 11 different patches (= configurations of the synthesizer's module) in the current Chant implementation:
 
-![patches](./images/chant-pict.png)
+<img src="./images/chant-pict.png" width="50%" align="center">
 
 
 ### Example
@@ -116,42 +116,40 @@ Each object type of Chant is represented here. This patch type is only one examp
 
 There are 2 banks of filters. This will utilize the number of the object (on the right names on the diagram). Indeed, the bank of filter whose number is 1 corresponds to the bank which filters only the bank of FOFs. Bank 2 corresponds to that which filters all the objects. Follows for example the patch StreamIDs.
 
-<code>
-1IDS  (...)
-{
-  145   Chant:PatchTypeExample/1/FOB/1/23/0./5.;
-  7     Chant:PatchTypeExample/1/REB/1/45/0./5.;
-  32    Chant:PatchTypeExample/1/NOI/1/0/0./6.;
-  12    Chant:PatchTypeExample/1/SND/1/0/0./6./"./snd/file.sf.rs";
-  122   Chant:PatchTypeExample/1/REB/2/85/0./6.;
-} (padding)
-</code>
+
+        1IDS  (...)
+        {
+            145   Chant:PatchTypeExample/1/FOB/1/23/0./5.;
+            7     Chant:PatchTypeExample/1/REB/1/45/0./5.;
+            32    Chant:PatchTypeExample/1/NOI/1/0/0./6.;
+            12    Chant:PatchTypeExample/1/SND/1/0/0./6./"./snd/file.sf.rs";
+            122   Chant:PatchTypeExample/1/REB/2/85/0./6.;
+         } (padding)
 
 NumID are independants. They must only be single. The number of sub-object, times of ends and beginning are also independent for each object. The object of NumID 7 is the bank of filters 1 of the patch. Then, it filters only the bank of FOFs. The object of NumID 122 is the bank of filters 2 which filters the bank of FOFs, the noise and the file sound.
 To have another StreamID:
-<code>
-123 Chant:PatchTypeExemple/1/REB/3/85/0./6.;
-</code>
-does not allow to have a third bank of filters, because a type of patch is fixed. Moreover, if it misses one of the components of the patch, then this patch will not appears in the synthesis. //A patch must be complete to be computed.//
+
+        123 Chant:PatchTypeExemple/1/REB/3/85/0./6.;
+
+does not allow to have a third bank of filters, because a type of patch is fixed. Moreover, if it misses one of the components of the patch, then this patch will not appears in the synthesis. _A patch must be complete to be computed._
 
 Stream ID SND of Patch2 contains the name of a sound file to filter. However, there is neither matrix, nor frame associated with this object.
 
-<code>
 Stream ID Example for a Patch1 :
-  1	Chant:Patch1/1/FOB/1/4/0./1.;
-  2	Chant:Patch1/1/REB/1/5/0./1.;
-  3	Chant:Patch1/1/NOI/1/0/0./1.;   // a noise doesn't have sub-object.
 
+        1	Chant:Patch1/1/FOB/1/4/0./1.;
+        2	Chant:Patch1/1/REB/1/5/0./1.;
+        3	Chant:Patch1/1/NOI/1/0/0./1.;   // a noise doesn't have sub-object.
 
 another Patch1:
-  4	Chant:Patch1/2/FOB/1/3/2./5.;
-  5	Chant:Patch1/2/REB/1/8/2./5.;
-  6	Chant:Patch1/2/NOI/1/0/2./5.;
 
+       4	Chant:Patch1/2/FOB/1/3/2./5.;
+       5	Chant:Patch1/2/REB/1/8/2./5.;
+       6	Chant:Patch1/2/NOI/1/0/2./5.;
 
 Patch2:
-  7	Chant:Patch2/1/NOI/1/0/0./4.;
-  8	Chant:Patch2/1/REB/1/5/0./5.;
-  9	Chant:Patch2/1/SND/1/0/0./4./"filename";
- </code>
 
+       7	Chant:Patch2/1/NOI/1/0/0./4.;
+       8	Chant:Patch2/1/REB/1/5/0./5.;
+       9	Chant:Patch2/1/SND/1/0/0./4./"filename";
+ 
