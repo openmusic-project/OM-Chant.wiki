@@ -103,7 +103,7 @@ Chant library can interpret of StreamID whose Source field is 'Chant' and where 
 
 There exist 11 different patches (= configurations of the synthesizer's module) in the current Chant implementation:
 
-[patches](./images/chant-pict.tif)
+![patches](./images/chant-pict.tif)
 
 
 ### Example
