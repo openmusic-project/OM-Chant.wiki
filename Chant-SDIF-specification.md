@@ -103,34 +103,14 @@ Chant library can interpret of StreamID whose Source field is 'Chant' and where 
 
 There exist 11 different patches (= configurations of the synthesizer's module) in the current Chant implementation:
 
-[patch0](./images/patch0.gif)
-
-![patch1](./images/patch1.gif)
-
-![patch2](./images/patch2.gif)
-
-![patch3](./images/patch3.gif)
-
-![patch4](./images/patch4.gif)
-
-![patch5](./images/patch5.gif)
-
-![patch6](./images/patch6.gif)
-
-![patch7](./images/patch7.gif)
-
-![patch8](./images/patch8.gif)
-
-![patch9](./images/patch9.gif)
-
-![patch10](./images/patch10.gif)
+![patches](./images/chant-pict.png)
 
 
 ### Example
 
 Let us take an example of the very general type of patch.
 
-{{ :bresson:projects:chant:patchexemple.gif }}
+![exemple](./images/PatchExemple.png)
 
 Each object type of Chant is represented here. This patch type is only one example and does not exist like predefined patch type.
 
