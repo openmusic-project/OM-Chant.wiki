@@ -90,8 +90,8 @@ Chant library can interpret of StreamID whose Source field is 'Chant' and where 
 
 ### Description of each element of TreeWay
 
-   * _PatchType_: It is the predefined type of patch in Chant to which belongs the indexed object. The possible values are Patch0, Patch1, ..., Patch10, (November98).
-   * _NumPatch_:Number which refers the patch among all patchs in the same type. One can control several patch of the Patch0 type. The first will have NumPatch=1 and second NumPatch=2...
+   * _PatchType_: Predefined type of patch in Chant to which belongs the indexed object. The possible values are Patch0, Patch1, ..., Patch10.
+   * _NumPatch_: Number which refers the patch among all patchs in the same type. One can control several patch of the Patch0 type. The first will have NumPatch=1 and second NumPatch=2...
    * _ObjType_: A Chant patch is an assembly of objects of different types. ObjType represents the type of the indexed object. The recognized types are: 'FOB', 'REB', 'NOI' and 'SND'. The three first are also predefined frames types signatures without version. Then, there is a link between the object type in TreeWay and the frame type which makes it possible to make move this object.
    * _NumObj_: If a patch contains several objects of same type, it is necessary to be able to refer each one of them. Then, NumObj determines which object of ObjType type frame addresses itself. The number has a very precise meaning for the patch connection. Also, the predefined patchs are fixed, one cannot have NumObj=3 if the patch contains only two objects. (cf. Exemple below).
    * _NbSubObj_: Maximum Numbers of sub-objects of the object indexed by StreamID. For a bank of FOFs, it is typically the number of FOFs maximum of the bank (in the same way for the banks of filters). The objects typified by 'NOI' or 'SND' are the noise and the files sounds. They do not have sub-objects. In this case NbSubObj=0.
@@ -103,17 +103,26 @@ Chant library can interpret of StreamID whose Source field is 'Chant' and where 
 
 There exist 11 different patches (= configurations of the synthesizer's module) in the current Chant implementation:
 
+[patch0](./images/patch0.gif)
 
-![patch0](./images/patch0.gif)
 ![patch1](./images/patch1.gif)
+
 ![patch2](./images/patch2.gif)
+
 ![patch3](./images/patch3.gif)
+
 ![patch4](./images/patch4.gif)
+
 ![patch5](./images/patch5.gif)
+
 ![patch6](./images/patch6.gif)
+
 ![patch7](./images/patch7.gif)
+
 ![patch8](./images/patch8.gif)
+
 ![patch9](./images/patch9.gif)
+
 ![patch10](./images/patch10.gif)
 
 
