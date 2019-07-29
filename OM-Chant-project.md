@@ -7,7 +7,7 @@ OM-Chant is a library for the control and integration of the Chant synthesiser i
 
 The Chant synthesiser was developed by Xavier Rodet and his team at IRCAM in the early 80s, at the origin in order to simulate and reproduce sung voice sounds, but also in order to create more abstract sounds using the same production model. 
 
-<img src="./images/chant.jpg" align="right" width="30%">
+<img src="./images/chant.jpg" align="right" width="45%">
 
 Chant implements the technique of "formant wave functions" (FOF / _Fonctions d'Ondes Formantiques_ in French).
 FOF synthesis models the vocal production system considering an excitation signal and its response to a resonant system.  The FOF synthesizer generates trains of small signals (simple sinusoids multiplied by an exponential envelope) at a given frequency (called _fundamental frequency_ / f0), which each contribute to the overall spectrum of the resulting signal with a "formant" (a FOF synthesiser is compound of several FOF generators in parallel, each one producing one formant).
@@ -20,6 +20,18 @@ A set of rules have been defined and integrated in early implementations of the 
 
 Chant was integrated in several environments and projects focusing on the control of sound synthesis. In Formes, high-level processes could be defined in a context integrating the control rules to advanced temporal structures. The Diphone software, more than ten years later, allowed to combine graphically static parameters blocks in order to generate continuous phrases by interpolation, but a the same time abandoned the "rule-based" synthesis aspects. Very few possibilities of were still available for the use of Chant,1) until its recent integration to OpenMusic. 
  
+## OM-Chant
+
+<img src="./images/chant-control.jpg" align="left" width="40%">
+<img src="./images/chant-events.jpg" align="right" width="40%">
+
+
+The basic the OM-Chant library allows to create Chant control-parameter data (formetted as [SDIF files]()) in visual programs and compositional processes developed in OM. sent to the Chant synthesizer to produce sounds . The notion of ***synthesis events***, inspired from a similar concept in the [OMChroma](https://github.com/openmusic-project/OMChroma) framework, his used to define high-level control structures in the form of parameter matrices _[parameters x components]_.
+
+Each synthesis event (or matrix) has a number of parameters (e.g. frequency, amplitude, bandwidth) defined for a number of "components" (typically, the different formants in a Chant synthesis process). The synthesis events have an "onset" (also called "action time") and a duration allowing to situate them in a larger-scale time structure. As a result, each event produces at least 2 control-frames in the corresponding to the state of a module at the event onset and at its end (onset + duration).
+
+Different types (or _classes_) of Chant synthesis events have been defined to control the FOF module parameters (classes CH-FOF and CH-F0), the resonant filters (class CH-FLT) or the noise generators (CH-NOISE). CH-F0 and CH-NOISE are not matrices but scalar controllers. 
+
 
 ## Reading
 
@@ -35,3 +47,7 @@ About the integration of Chant in OpenMusic:
   * Bresson, J. Stroppa, M. [The Control of the CHANT Synthesizer in OpenMusic: Modelling Continuous Aspects in Sound Synthesis](https://hal.archives-ouvertes.fr/hal-01161282). International Computer Music Conference (ICMC'11), Huddersfield, UK, 2011.
   * Bresson, J., Foulon, R., Stroppa, M. [Reduction as a Transition Controller for Sound Synthesis Events](https://hal.archives-ouvertes.fr/hal-00959107). ACM SIGPLAN workshop on Functional art, music, modeling & design (FARM '13), Boston, USA, 2013.  
 
+## More on this wiki:
+
+  * [The Chant-SDIF specification]()
+  * [Continuous control procedures in OM-Chant 2.0]() 
