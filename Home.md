@@ -1,3 +1,23 @@
 # OM-Chant project Wiki
 
 OM-Chant is a library for the control and integration of the Chant synthesiser in OpenMusic. This integration implies specific issues related to the "phrase-oriented" and continuous aspects of the control of Chant, and provides innovative approaches and sound creation processes to be implemented in the computer-aided composition environment. 
+
+![sonagram](images/sonagram.png)
+
+## About Chant
+
+The Chant synthesiser was developed by Xavier Rodet and his team at IRCAM in the early 80s, at the origin in order to simulate and reproduce sung voice sounds, but also in order to create more abstract sounds using the same production model. 
+
+<img src="./images/chant.jpg" align="right">
+
+Chant implements the technique of "formant wave functions" (FOF / _Fonctions d'Ondes Formantoques_ in French).
+FOF synthesis models the vocal production system considering an excitation signal and its response to a resonant system.  The FOF synthesizer generates trains of small signals (simple sinusoids multiplied by an exponential envelope) at a given frequency (called _fundamental frequency_ / f0), which each contribute to the overall spectrum of the resulting signal with a "formant" (a FOF synthesiser is compound of several FOF generators in parallel, each one producing one formant).
+
+Formants are modulations of the spectrum characterizing vocal signals. They can be described with few simple and intuitive parameters (central frequency, amplitude, bandwidth, etc.) which have a direct matching with the parameters of the FOFs.
+
+ The Chant synthesiser is initialised by the connexion of several synthesis or processing modules. These modules can be FOF generators, but also noise generators, sounds, or resonant filter banks. The control is performed by independent processes setting and updating periodically the values of the different parameters of these modules.
+
+A set of rules have been defined and integrated in early implementations of the synthesiser, allowing to obtain more "natural sounds" by computing or linking the value of some parameters to the evolution of others (e.g., say, the formant frequency may slightly vary on the amplitude and fundamental frequency, etc.) Standard controls such as the jitter (parametrized random perturbations around a given parameter value) or the vibrato (sinusoidal modulation) also allow to add quality and realism to the synthesised sounds.
+
+Chant was integrated in several environments and projects focusing on the control of sound synthesis. In Formes, high-level processes could be defined in a context integrating the control rules to advanced temporal structures. The Diphone software, more than ten years later, allowed to combine graphically static parameters blocks in order to generate continuous phrases by interpolation, but a the same time abandoned the "rule-based" synthesis aspects. Very few possibilities of were still available for the use of Chant,1) until its recent integration to OpenMusic. 
+ 
