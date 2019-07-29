@@ -28,16 +28,17 @@ The basic the OM-Chant library allows to create Chant control-parameter data (fo
 
 Each synthesis event (or matrix) has a number of parameters (e.g. frequency, amplitude, bandwidth) defined for a number of "components" (typically, the different formants in a Chant synthesis process). The synthesis events have an "onset" (also called "action time") and a duration allowing to situate them in a larger-scale time structure. As a result, each event produces at least 2 control-frames in the corresponding to the state of a module at the event onset and at its end (onset + duration).
 
+<img src="./images/chant-events.png" align="right" width="50%">
+
 Different types (or _classes_) of Chant synthesis events have been defined to control the FOF module parameters (classes CH-FOF and CH-F0), the resonant filters (class CH-FLT) or the noise generators (CH-NOISE). CH-F0 and CH-NOISE are not matrices but scalar controllers. 
 
-<img src="./images/chant-events.png" align="center" width="40%">
 
 ## Continuous Control
 
 The control and internal structure of the OM-Chant framework allow for a "continuous" approach of the sound synthesis processes with Chant. 
 While the compositional framework in OM is discrete and "event-based", Chant takes the control sequence to produce a monophonic "phrase" out of the specified state and variation of the parameters.
 
-<img src="./images/effects.png" align="left" width="40%">
+<img src="./images/effects.png" align="left" width="50%">
 
 The evolution of the paramaters can controlled at different levels in the control processes :
 
@@ -65,3 +66,4 @@ About the integration of Chant in OpenMusic:
 
   * [The Chant-SDIF specification]()
   * [Continuous control procedures in OM-Chant 2.0]() 
+  * [Examples]() 
