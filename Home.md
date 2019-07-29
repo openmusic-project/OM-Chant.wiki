@@ -21,3 +21,18 @@ A set of rules have been defined and integrated in early implementations of the 
 
 Chant was integrated in several environments and projects focusing on the control of sound synthesis. In Formes, high-level processes could be defined in a context integrating the control rules to advanced temporal structures. The Diphone software, more than ten years later, allowed to combine graphically static parameters blocks in order to generate continuous phrases by interpolation, but a the same time abandoned the "rule-based" synthesis aspects. Very few possibilities of were still available for the use of Chant,1) until its recent integration to OpenMusic. 
  
+
+## REading
+
+Computer Music Journal 8(3), 1984, contains 3 reference articles about the chant project and the original works of Xavier Rodet and the Analysis/Synthesis team:
+
+  * Rodet, X. Time-domain Formant-wave Function Synthesis
+  * Rodet, X., Potard, Y., Barrière, J.-B. The CHANT Project : From the Synthesis of the Singing Voice to Synthesis in General
+  * Rodet, X., Cointe, P. Formes: Compostion and Scheduling of Processes
+
+About the integration of Chant in OpenMusic:
+
+  * Bresson, J., Michon, R. [Implémentations et contrôle du synthétiseur CHANT dans OpenMusic](https://hal.archives-ouvertes.fr/hal-01157083). Actes des Journées d'informatique Musicale, Saint Etienne, France, 2011.
+  * Bresson, J. Stroppa, M. [The Control of the CHANT Synthesizer in OpenMusic: Modelling Continuous Aspects in Sound Synthesis](https://hal.archives-ouvertes.fr/hal-01161282). International Computer Music Conference (ICMC'11), Huddersfield, UK, 2011.
+  * Bresson, J., Foulon, R., Stroppa, M. [Reduction as a Transition Controller for Sound Synthesis Events](https://hal.archives-ouvertes.fr/hal-00959107). ACM SIGPLAN workshop on Functional art, music, modeling & design (FARM '13), Boston, USA, 2013.  
+
