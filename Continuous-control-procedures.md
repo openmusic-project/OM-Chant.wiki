@@ -36,14 +36,15 @@ Two BPFs events are given as an input to determine the "morphing profile". If tw
 Several tools are available to define a sequence of events in the OpenMusic _maquettes_ editors, by creating TemporalBoxes representing the CH-FOF and CH-F0 events. 
 This way, basic events such as constant f0, f0 with vibrato/jitter, fofs, fof morphing, etc. can be created and moved within a maquette, to produce complex processes such as a vocal phrase.
 
-{{:foulon:om-chant:maquetteall.png?400|}}
-{{ :foulon:om-chant:maq-morph.png?470|}}
-
+![maq1](images/maquetteall.png)
+![maq2](images/maq-morph.png)
 
 The maquette containing Chant eventcan be generated from other musical structures, such as OpenMusic's CHORD-SEQ.
 
-{{ :foulon:om-chant:make-maq.png?350 |}}
+![maq-cseq](images/make-maq.png)
 
+-------------------
 
+***Find these different examples (and more) in the OM-Chant library example patches...***
 
 
