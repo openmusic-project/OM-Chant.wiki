@@ -8,9 +8,9 @@ OM-Chant is a library for the control and integration of the Chant synthesiser i
 
 The Chant synthesiser was developed by Xavier Rodet and his team at IRCAM in the early 80s, at the origin in order to simulate and reproduce sung voice sounds, but also in order to create more abstract sounds using the same production model. 
 
-<img src="./images/chant.jpg" align="right">
+<img src="./images/chant.jpg" align="right" width="30%">
 
-Chant implements the technique of "formant wave functions" (FOF / _Fonctions d'Ondes Formantoques_ in French).
+Chant implements the technique of "formant wave functions" (FOF / _Fonctions d'Ondes Formantiques_ in French).
 FOF synthesis models the vocal production system considering an excitation signal and its response to a resonant system.  The FOF synthesizer generates trains of small signals (simple sinusoids multiplied by an exponential envelope) at a given frequency (called _fundamental frequency_ / f0), which each contribute to the overall spectrum of the resulting signal with a "formant" (a FOF synthesiser is compound of several FOF generators in parallel, each one producing one formant).
 
 Formants are modulations of the spectrum characterizing vocal signals. They can be described with few simple and intuitive parameters (central frequency, amplitude, bandwidth, etc.) which have a direct matching with the parameters of the FOFs.
@@ -22,7 +22,7 @@ A set of rules have been defined and integrated in early implementations of the 
 Chant was integrated in several environments and projects focusing on the control of sound synthesis. In Formes, high-level processes could be defined in a context integrating the control rules to advanced temporal structures. The Diphone software, more than ten years later, allowed to combine graphically static parameters blocks in order to generate continuous phrases by interpolation, but a the same time abandoned the "rule-based" synthesis aspects. Very few possibilities of were still available for the use of Chant,1) until its recent integration to OpenMusic. 
  
 
-## REading
+## Reading
 
 Computer Music Journal 8(3), 1984, contains 3 reference articles about the chant project and the original works of Xavier Rodet and the Analysis/Synthesis team:
 
