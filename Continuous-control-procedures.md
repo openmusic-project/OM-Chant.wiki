@@ -9,14 +9,14 @@ The function **gen-inter-fof** takes two ch-fof events, and produces a new one w
 The transition is created following a "transition profile", stored in a **phoneme** object.
 A **phoneme** object is a matrix, which stores a set of curves representing the evolution of formantic parameters over time (during the transition), and an interpolation curve to morph the transition from the first CH-FOF event to the second one.
 
-![phoneme](iamges/phoneme.png)
+![phoneme](images/phoneme.png)
 
 The transition event itself will take place :
   * in the gap bewteen the two events, if they are distant.
   * on the portion where the two events are overlapping, if it's the case.
   * before the second event, with a duration fixed by the user
 
-![cases](iamges/cases.png)
+![cases](images/cases.png)
 
 This function can be used with the **ch-transition** tool, to create transitions within a stream of CH-FOF events.
 
@@ -27,7 +27,7 @@ This function can be used with the **ch-transition** tool, to create transitions
 The function **fof-morph** creates an non-linear interpolation (morphing) between the formantic parameters of two (or more) CH-FOF events. The morphing is effective on the portion where the CH-FOF events are overlapping.
 Two BPFs events are given as an input to determine the "morphing profile". If two events are overlapping, only the first one is used, and if three events are overlapping, both will define the morphing profile (in this case, we use the term "3D morphing").
 
-![morph](iamges/morph.png)
+![morph](images/morph.png)
 
 
 
