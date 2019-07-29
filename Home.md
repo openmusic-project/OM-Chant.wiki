@@ -69,7 +69,7 @@ About the integration of Chant in OpenMusic:
 
 ## More on this wiki:
 
-  * [The Chant-SDIF specification]()
+  * [The Chant-SDIF specification](./Chant-SDIF-specification)
   * [Chant control rules](./Chant-control-rules)
   * [Continuous control procedures in OM-Chant 2.0]() 
   * [Examples]() 
