@@ -26,7 +26,8 @@ Chant was integrated in several environments and projects focusing on the contro
 
 The basic the OM-Chant library allows to create Chant control-parameter data (formetted as [SDIF files]()) in visual programs and compositional processes developed in OM. sent to the Chant synthesizer to produce sounds . The notion of ***synthesis events***, inspired from a similar concept in the [OMChroma](https://github.com/openmusic-project/OMChroma) framework, his used to define high-level control structures in the form of parameter matrices _[parameters x components]_.
 
-Each synthesis event (or matrix) has a number of parameters (e.g. frequency, amplitude, bandwidth) defined for a number of "components" (typically, the different formants in a Chant synthesis process). The synthesis events have an "onset" (also called "action time") and a duration allowing to situate them in a larger-scale time structure. As a result, each event produces at least 2 control-frames in the corresponding to the state of a module at the event onset and at its end (onset + duration).
+A ***synthesis events*** is a symbolic entity which can be created and manipulated in high-level compositional processes, and composed in temproal structures. 
+Each synthesis event (or matrix) has a number of parameters (e.g. frequency, amplitude, bandwidth) defined for a number of "components" (typically, the different formants in a Chant synthesis process). The synthesis events have an "onset" (also called "action time") and a duration allowing to situate them in the time structure. As a result, each event produces at least 2 control-frames in the corresponding to the state of a module at the event onset and at its end (onset + duration).
 
 <img src="./images/chant-events.png" align="right" width="50%">
 
@@ -34,6 +35,8 @@ Different types (or _classes_) of Chant synthesis events have been defined to co
 
 
 ## Continuous Control
+
+The Chant synthesis events created in an OM patch are translated in a continuous stream of SDIF frames controlling the synthesize. This transfer from the discrete domain of composition to the continuous domain of sound synthesis is one of the major challenges and interests of the OM-Chant library.
 
 The control and internal structure of the OM-Chant framework allow for a "continuous" approach of the sound synthesis processes with Chant. 
 While the compositional framework in OM is discrete and "event-based", Chant takes the control sequence to produce a monophonic "phrase" out of the specified state and variation of the parameters.
