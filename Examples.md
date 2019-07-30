@@ -10,11 +10,13 @@ The basic controls we use for the following examples are the different "FOFs" wh
 <html>
 <table>
 <tr>
-<td><img src="./examples/random-vowels.png" width="200em"><td> 
+<td>
+<img src="./examples/random-vowels.png" width="200em">
+</td> 
 <td> 
-A random sequence of vowels "sung" by OM-Chant 
-<br><a href="./examples/random-vowels.mp3"><img src="examples/hp.png"></a>
-<br> <i>[see OM-Chant tutorial patch #26]</i> 
+<i>OM-Chant tutorial patch #26:</i> 
+<br>A random sequence of vowels "sung" by OM-Chant 
+<br><a href="./examples/random-vowels.mp3"><img src="examples/hp.png" align="center"></a>
 </td>
 </tr>
 </table>
