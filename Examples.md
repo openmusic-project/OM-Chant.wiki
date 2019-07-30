@@ -14,7 +14,7 @@ The basic controls we use for the following examples are the different "FOFs" wh
 <td> A random sequence of vowels "sung" by OM-Chant 
 <br> <i>[see OM-Chant tutorial patch #26]</i> 
 <br><br>
-<video src="./examples/random-vowels.mp3" controls preload>bla bla</video>
+<a href="./examples/random-vowels.mp3">[AUDIO]</a>
 </td>
 </tr>
 </table>
