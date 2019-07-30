@@ -70,8 +70,8 @@ These examples were created using the OM-Chant tools in the OpenMusic _maquette_
 <table>
 
 <tr>
-<td>
-<img src="./examples/maquette-morphing-patch.png" width="400em">
+<td width="30%">
+<img src="./examples/maquette-morphing-patch.png" width="200em">
 </td> 
 <td> 
 In this example, we create a morphing between a human-sounding vowel, and a harmonic sound. The resolution of the morphing (number of samples) is used to obtain various effects : a regular value, such as of 500 will produce a smooth morphing, whereas a low value like 50 will produce a strange (but interesting) effect. The sound example and the sonogram (which shows an aliasing phenomenon) have been produced with a 50 sample morphing (low resolution). 
@@ -82,7 +82,7 @@ In this example, we create a morphing between a human-sounding vowel, and a harm
 
 <tr>
 <td>
-<img src="./examples/phone-to-voice-patch.png" width="400px">
+<img src="./examples/phone-to-voice-patch.png" width="200em">
 </td> 
 <td> 
 In this example, we produced a phone ringtone, which evolves in a female lyric voice. The ringtone has been created using the formant synthesis technique (we basically recreated a phone tone with formants). More and more vibrato is used as the phrase evolves in a human voice. The amount of vibrato is controlled by the height of the f0 modules. 
@@ -99,8 +99,8 @@ In this example, we produced a phone ringtone, which evolves in a female lyric v
 <html>
 <table>
 <tr>
-<td>
-<img src="./examples/3dmorphing-patch.png" width="400px">
+<td width="30%">
+<img src="./examples/3dmorphing-patch.png" width="200em">
 </td> 
 <td> 
 In this example, we transform three overlapping ch-fof events, in one morphed event. This morphed event is defined by two BPFs : the first one represents the morphing trajectory between the first and the second events, and the second one between the first morphing and the third event. 
@@ -118,7 +118,8 @@ In this example, we transform three overlapping ch-fof events, in one morphed ev
 <html>
 <table>
 <tr>
-<td></td> 
+<td width="10%">
+</td> 
 <td> 
  In this example, we create a trilled 'r', with a deccelerando (which is impossible to perform by a human singer). 
 <br>
