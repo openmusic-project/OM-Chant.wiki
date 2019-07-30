@@ -62,3 +62,34 @@ The Chant modules used for the following examples are the FOF generators, which 
 
 These examples were produced by R. Foulon in his Master's thesis project: [Etude et implémentation de procédures de contrôle continu pour la synthèse par fonctions d'ondes formantiques](http://articles.ircam.fr/textes/Foulon12a/index.pdf)
 
+#### Voice — Synthetic transitions
+
+These examples were created using the OM-Chant tools in the OpenMusic _maquette_ editor.
+
+<html>
+<table>
+
+<tr>
+<td>
+<img src="./examples/maquette-morphing-patch.png" width="200em">
+</td> 
+<td> 
+In this example, we create a morphing between a human-sounding vowel, and a harmonic sound. The resolution of the morphing (number of samples) is used to obtain various effects : a regular value, such as of 500 will produce a smooth morphing, whereas a low value like 50 will produce a strange (but interesting) effect. The sound example and the sonogram (which shows an aliasing phenomenon) have been produced with a 50 sample morphing (low resolution). 
+<br>
+<br><a href="./examples/maquette-morphing.mp3"><img src="examples/maquette-morphing.png" align="center"></a>
+</td>
+</tr>
+
+<tr>
+<td>
+<img src="./examples/phone-to-voice-patch.png" width="200em">
+</td> 
+<td> 
+In this example, we produced a phone ringtone, which evolves in a female lyric voice. The ringtone has been created using the formant synthesis technique (we basically recreated a phone tone with formants). More and more vibrato is used as the phrase evolves in a human voice. The amount of vibrato is controlled by the height of the f0 modules. 
+<br>
+<br><a href="./examples/phone-to-voice.mp3"><img src="examples/phone-to-voice.png" align="center"></a>
+</td>
+</tr>
+
+</table>
+</html>
