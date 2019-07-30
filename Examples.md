@@ -57,3 +57,8 @@ The Chant modules used for the following examples are the FOF generators, which 
 
 </table>
 </html>
+
+### More examples
+
+These examples were produced by R. Foulon in his Master's thesis project: [Etude et implémentation de procédures de contrôle continu pour la synthèse par fonctions d'ondes formantiques](http://articles.ircam.fr/textes/Foulon12a/index.pdf)
+
