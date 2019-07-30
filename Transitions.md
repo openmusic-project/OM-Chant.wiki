@@ -64,9 +64,7 @@ The transition control functions used for f0 and FOF processing are independent 
 
 ## A "real" example...
 
-<img src="./images/transitions/reorso.png" align="left" width="25%">
-<br>
-<img src="./images/transitions/death-ro.png" align="left" width="25%">
+<img src="./images/transitions/death-ro.png" align="left" width="35%">
 
 This technique has been used for the creation of synthetic sounds and voices in the opera _Re Orso_ by Marco Stroppa. 
 
