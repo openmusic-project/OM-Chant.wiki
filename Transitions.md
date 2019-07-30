@@ -44,4 +44,20 @@ We can use this additional rule in the sequence reduction:
 
 [![](images/transitions/inter-phoneme-steps.png)](images/transitions/inter-phoneme.mp3)
 
+### Strategy #3: Merging events
 
+In this third type of transition control, the successive events are cross-faded pairwise in the reduction: 
+
+![](images/transitions/f0-crossfade-bpf.png)
+
+This solution is actually the one giving the best results (even if it is heavier computationally, due to the growing data structure to process in the successive steps of the reduction).
+
+[![](images/transitions/f0-crossfade-steps.png)](images/transitions/f0-crossfade.mp3)
+
+The same principle can apply to the FOF components, for instance using a matrix morphing (see OM-Chant help-patch #37).
+
+![](images/transitions/fof-morphing-patch.png)
+
+The transition control functions used for f0 and FOF processing are independent and freely combinable. 
+
+[![](images/transitions/fof-morphing-steps.png)](images/transitions/fof-morphing.mp3)
