@@ -56,8 +56,24 @@ This solution is actually the one giving the best results (even if it is heavier
 
 The same principle can apply to the FOF components, for instance using a matrix morphing (see OM-Chant help-patch #37).
 
-![](images/transitions/fof-morphing-patch.png)
+![](images/transitions/fof-morphing-patch.png)[![](images/transitions/fof-morphing-steps.png)](images/transitions/fof-morphing.mp3)
 
 The transition control functions used for f0 and FOF processing are independent and freely combinable. 
 
-[![](images/transitions/fof-morphing-steps.png)](images/transitions/fof-morphing.mp3)
+------
+
+## A "real" example...
+
+<img src="./images/transitions/reorso.png" align="center" width="25%">
+
+This technique has been used for the creation of synthetic sounds and voices in the opera _Re Orso_ by Marco Stroppa. 
+
+<img src="./images/transitions/death-ro-patch.png" align="right" width="35%">
+
+The passage of the "death of the kind" is probably the most spectacular example. In this passage, the FOF events are a progressive transformation from the formants corresponding to a sequence of sung vowels (imitating the dying king's voice) and the numerous and narrow harmonics (or "partials" in terms of spectral analysis) of a bell. The fundamental frequency evolution is a glissando from the original sung pitch to very low frequencies, and is finally perceived as a sequence of pulses exciting the bell resonators.
+
+The precise tuning of the synthesis parameters and the joint controlled transitions in this overall process is performed in a patch which structure is similar to the one seen in the previous examples.
+
+=> Check this [simplified version of the sound](images/transitions/death-ro.mp3), obtained directly from this patch.
+
+
