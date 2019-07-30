@@ -13,7 +13,14 @@ With overlapping tone (as in the previous score) the control streams for the suc
 
 ![](images/transitions/f02.png)
 
-OM-Chant includes a sequence-reduction mechanism implemented through the **ch-transition** function, which helps handling such situation and control the transition between Chant control events.
+**OM-Chant includes a sequence-reduction mechanism implemented through the **CH-TRANSITION** function, which helps handling such situation and control the transition between Chant control events.**
 
 ![](images/transitions/transitions.png)
 
+The following strategies can be found in the OM-Chant tutorial patches #31 to #35.
+
+#### Strategy #1: Time-intervals modifications
+
+By restricting the time intervals of the events, we avoid the conflicting regions. Working on the FOF events instead of the F0 curves prevents from time distorsions with the vibrato. _(The picture below is a transition-controller viewing utility. Click on the picture to hear the result)_
+
+[![](images/transitions/time-amp.png)](images/transitions/silence.mp3)
