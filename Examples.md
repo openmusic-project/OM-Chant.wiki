@@ -71,7 +71,7 @@ These examples were created using the OM-Chant tools in the OpenMusic _maquette_
 
 <tr>
 <td>
-<img src="./examples/maquette-morphing-patch.png" width="30%">
+<img src="./examples/maquette-morphing-patch.png" width="200px">
 </td> 
 <td> 
 In this example, we create a morphing between a human-sounding vowel, and a harmonic sound. The resolution of the morphing (number of samples) is used to obtain various effects : a regular value, such as of 500 will produce a smooth morphing, whereas a low value like 50 will produce a strange (but interesting) effect. The sound example and the sonogram (which shows an aliasing phenomenon) have been produced with a 50 sample morphing (low resolution). 
