@@ -1,0 +1,3 @@
+Duet 
+
+In this example, we generate and mix the result of two maquettes, to obtain a duet, in which each voice sings a different text. The first voice is a bass singer, the second one a soprano singer. 

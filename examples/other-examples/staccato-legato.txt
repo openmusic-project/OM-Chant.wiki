@@ -1,0 +1,3 @@
+Staccato to legato transitions
+
+In this example, a stream of ch-fof events is generated, which parameters represent random vowels. We use "ch-transition" to create a "staccato-legato" transition between each couple of successive events, which will model both articulations, and also the intermediate states (a mix between the two). The staccato or legato character of each transition is controlled by a sampled bpf, evolving from 0 (pure staccato) to 1 (pure legato). 

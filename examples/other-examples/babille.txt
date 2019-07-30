@@ -1,0 +1,3 @@
+B consonant accelerando
+
+In this example, a stream of ch-fof events is generated, which parameters represent random vowels. Here, we use "ch-transition" to create a transition between each couple of successive events, following a transition profile which imitates the 'b' consonant. 
