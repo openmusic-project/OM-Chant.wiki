@@ -71,7 +71,7 @@ These examples were created using the OM-Chant tools in the OpenMusic _maquette_
 
 <tr>
 <td>
-<img src="./examples/maquette-morphing-patch.png" width="400px">
+<img src="./examples/maquette-morphing-patch.png" width="400em">
 </td> 
 <td> 
 In this example, we create a morphing between a human-sounding vowel, and a harmonic sound. The resolution of the morphing (number of samples) is used to obtain various effects : a regular value, such as of 500 will produce a smooth morphing, whereas a low value like 50 will produce a strange (but interesting) effect. The sound example and the sonogram (which shows an aliasing phenomenon) have been produced with a 50 sample morphing (low resolution). 
@@ -100,12 +100,12 @@ In this example, we produced a phone ringtone, which evolves in a female lyric v
 <table>
 <tr>
 <td>
-<img src="./examples/3Dmorphing-patch.png" width="400px">
+<img src="./examples/3dmorphing-patch.png" width="400px">
 </td> 
 <td> 
 In this example, we transform three overlapping ch-fof events, in one morphed event. This morphed event is defined by two BPFs : the first one represents the morphing trajectory between the first and the second events, and the second one between the first morphing and the third event. 
 <br>
-<br><a href="./examples/3Dmorphing.mp3"><img src="examples/3Dmorphing.png" align="center" width="300em"></a>
+<br><a href="./examples/3dmorphing.mp3"><img src="examples/3dmorphing.png" align="center" width="300em"></a>
 </td>
 </tr>
 
