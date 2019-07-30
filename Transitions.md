@@ -15,12 +15,33 @@ With overlapping tone (as in the previous score) the control streams for the suc
 
 **OM-Chant includes a sequence-reduction mechanism implemented through the **CH-TRANSITION** function, which helps handling such situation and control the transition between Chant control events.**
 
-![](images/transitions/transitions.png)
+![](images/transitions/transition-patch.png)
 
 The following strategies can be found in the OM-Chant tutorial patches #31 to #35.
 
-#### Strategy #1: Time-intervals modifications
+### Strategy #1: Time-intervals modifications
 
 By restricting the time intervals of the events, we avoid the conflicting regions. Working on the FOF events instead of the F0 curves prevents from time distorsions with the vibrato. _(The picture below is a transition-controller viewing utility. Click on the picture to hear the result)_
 
-[![](images/transitions/time-amp.png)](images/transitions/silence.mp3)
+[![](images/transitions/time-modif-steps.png)](images/transitions/time-modif.mp3)
+
+### Strategy #2: Generation of intermediate events
+
+The production of events in the overlapping intervals permits further possibilities.
+We work here on the f0 controller:
+
+![](images/transitions/inter-f0-bpf.png)
+
+We note some artefacts due to (a) time modifications of the vibrato curves and (b) phase discontinuities between the initial and intermediate events.
+
+[![](images/transitions/inter-f0-steps.png)](images/transitions/inter-f0.mp3)
+
+In this other example we use the ***PHONEME*** data structure to describe a particular transition process between FOF events, which (roughly) corresponds to the parameter's profiles for the vocal consonant [m].
+
+![](images/transitions/phoneme-m-patch.png)
+
+We can use this additional rule in the sequence reduction:
+
+[![](images/transitions/inter-phoneme-steps.png)](images/transitions/inter-phoneme.mp3)
+
+
