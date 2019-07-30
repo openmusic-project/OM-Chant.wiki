@@ -62,6 +62,8 @@ The Chant modules used for the following examples are the FOF generators, which 
 
 These examples were produced by R. Foulon in his Master's thesis project: [Etude et implémentation de procédures de contrôle continu pour la synthèse par fonctions d'ondes formantiques](http://articles.ircam.fr/textes/Foulon12a/index.pdf)
 
+_Click on the sonagram pictures to hear the audio results._
+
 #### Voice — Synthetic transitions
 
 These examples were created using the OM-Chant tools in the OpenMusic _maquette_ editor.
