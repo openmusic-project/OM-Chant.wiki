@@ -12,7 +12,7 @@ The basic controls we use for the following examples are the different "FOFs" wh
 <br> <i>[see OM-Chant tutorial patch #26]</i> 
 <br><br> 
 <audio controls="controls">
-  <source type="audio/mp3" src="./examples/random-vowels..mp3"></source>
+  <source type="audio/mp3" src="./examples/random-vowels.mp3"></source>
 </audio>
 </td>
 </tr>
