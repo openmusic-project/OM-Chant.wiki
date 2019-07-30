@@ -3,3 +3,7 @@ OM-Chant allows to control the Chant synthesizer using sequences of "events" gen
 The basic controls we use for the following examples are the different "FOFs" which control the formants in the sound spectrum, and the fundamental frequency (called "f0"). A great deal of complexity can then be programmed and embedded in the synthesis events. By generating and mixing Chant-synthesized events, reproductions of "classical" singing voices can be generated, as well as virtual choirs or much more extraneous sounds.
 
 ### Examples from OM-Chant tutorials
+
+|||
+|-----|-----------|
+|  ![](examples/random-vowels.png)  |  A random sequence of vowels "sung" by OM-Chant <br> _[see OM-Chant tutorial patch #26]_ \\ \\ ![](examples/random-vowels.mp3)  |
