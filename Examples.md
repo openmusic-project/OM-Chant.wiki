@@ -4,6 +4,17 @@ The basic controls we use for the following examples are the different "FOFs" wh
 
 ### Examples from OM-Chant tutorials
 
-|||
-|-----|-----------|
-|  ![](examples/random-vowels.png)  |  A random sequence of vowels "sung" by OM-Chant <br> _[see OM-Chant tutorial patch #26]_ \\ \\ ![](examples/random-vowels.mp3)  |
+<html>
+<table>
+<tr>
+<td><img src="./examples/random-vowels.png" width="200em"><td> 
+<td> A random sequence of vowels "sung" by OM-Chant 
+<br> <i>[see OM-Chant tutorial patch #26]</i> 
+<br><br> 
+<audio controls="controls">
+  <source type="audio/mp3" src="./examples/random-vowels..mp3"></source>
+</audio>
+</td>
+</tr>
+</table>
+</html>
