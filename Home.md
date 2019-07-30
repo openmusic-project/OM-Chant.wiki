@@ -71,5 +71,6 @@ About the integration of Chant in OpenMusic:
 
   * [The Chant-SDIF specification](./Chant-SDIF-specification)
   * [Chant control rules](./Chant-control-rules)
+  * [Transitions](./Transitions)
   * [Continuous control procedures in OM-Chant 2.0](./Continuous-control-procedures) 
   * [Examples](./Examples) 
